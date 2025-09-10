@@ -1,0 +1,7 @@
+/venv
+__pycache__
+
+# Ignore migration files
+**/migrations/
+**/media
+.env
